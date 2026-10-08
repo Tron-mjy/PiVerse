@@ -1,0 +1,7 @@
+.idea/
+.vscode/
+Notes/
+Test/
+.env
+config.yaml
+resources/
