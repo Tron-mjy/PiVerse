@@ -1,7 +1,10 @@
 .idea/
 .vscode/
-Notes/
+notes/
 Test/
+.run/
+models/
+dataset/
+resources/
 .env
 config.yaml
-resources/
