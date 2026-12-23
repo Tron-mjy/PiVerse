@@ -12,12 +12,12 @@ class AnimeBrain(nn.Module):    # 所有神经网络模块的基类
         super().__init__()
         self.backbone = timm.create_model(  # 用于从RGB中逐步提取组合和压缩图像信息
             MODEL_ID,
-            pretrained = pretrained # 加载已有的预训练权重
+            pretrained = pretrained         # 加载已有的预训练权重
         )
         self.feature_dim = (
             self.backbone
-            .get_classifier()   # 模型的分类器
-            .in_features        # 该全连接层的输入维度
+            .get_classifier()               # 模型的分类器
+            .in_features                    # 该全连接层的输入维度
         )
         self.backbone.reset_classifier(0)   # 移除原有分类头
         self.character_head = nn.Linear(    # 自己的分类头，全连接层y=Wx+B
