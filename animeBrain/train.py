@@ -47,15 +47,21 @@ transform = create_torchvision_transforms(
 # ==========================
 # 3. 加载数据集
 # ==========================
+def rgb_loader(path):
+    return load_image(
+        path,
+        mode = "RGB",
+        force_background = "white"
+    )
 train_dataset = ImageFolder(
     root = "../dataset/anime/train",
     transform = transform,
-    loader = load_image
+    loader = rgb_loader
 )
 val_dataset = ImageFolder(
     root = "../dataset/anime/val",
     transform = transform,
-    loader= load_image
+    loader= rgb_loader
 )
 assert (
     train_dataset.class_to_idx
