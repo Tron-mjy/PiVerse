@@ -137,10 +137,10 @@ def validate():
     for images,labels in val_loader:
         images = images.to(DEVICE)
         labels = labels.to(DEVICE)
-        logits =model(images)
+        logits = model(images)
         loss = criterion(logits,labels)
         total_loss += loss.item() * labels.size(0)
-        predictions =logits.argmax(dim=1)
+        predictions = logits.argmax(dim=1)
         correct += (
             predictions == labels
         ).sum().item()

@@ -1,5 +1,19 @@
 # 项目教程
 
+## animeBrainV1训练
+```bash
+# 创建训练文件夹
+cd ../animeBrain
+mkdir dataset/train
+mkdir dataset/val
+mkdir dataset/test
+
+mkdir dataset/train/sakurajima_mai
+mkdir dataset/train/makinohara_shoko
+mkdir dataset/val/sakurajima_mai
+mkdir dataset/val/makinohara_shoko
+```
+
 ## Galaxy S9+刷ROOT
 
 [参考教程](https://www.impdx.vip/archives/guo-xing-s9-sm-g9650-shua-ru-twrp-mgasik)

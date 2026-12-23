@@ -8,3 +8,4 @@ dataset/
 resources/
 .env
 config.yaml
+*.pth
