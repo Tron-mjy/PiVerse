@@ -32,7 +32,7 @@ class_to_idx = checkpoint["class_to_idx"]
 num_classes = len(class_to_idx)
 print("角色编号",class_to_idx)
 print("类别数量",num_classes)
-print("保存伦茨",checkpoint["epoch"])
+print("保存轮次",checkpoint["epoch"])
 print("验证准确率",checkpoint["val_accuracy"])
 print("预处理配置",checkpoint["preprocess"])
 
